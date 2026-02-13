@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portofolio Reza Sabastian</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="logo">RS<span>.</span></div>
+  <div class="menu-btn" id="menuBtn">☰</div>
+  <ul class="menu" id="menu">
+    <li><a href="#beranda">Beranda</a></li>
+    <li><a href="#profil">Profil</a></li>
+    <li><a href="#kompetensi">Kompetensi</a></li>
+    <li><a href="#portofolio">Proyek</a></li>
+    <li><a href="#artikel">Artikel</a></li>
+    <li><a href="#kontak">Kontak</a></li>
+  </ul>
+</nav>
+
+<section id="beranda" class="hero-section">
+  <div class="hero-content">
+    <h1>Membangun Masa Depan <br><span class="highlight">Melalui Kode.</span></h1>
+    <p>Halo, saya Reza Sabastian. Seorang pelajar dan pengembang web antusias yang berfokus pada pembuatan solusi digital yang bersih, efisien, dan berdampak.</p>
+    <a href="#portofolio" class="btn-primary">Lihat Karya</a>
+  </div>
+</section>
+
+<section id="profil">
+  <div class="container">
+    <h1>Profil Profesional</h1>
+    <div class="profil-wrapper">
+      <img src="foto.jpg" alt="Foto Profil Reza" class="profil-img">
+      <div class="profil-text">
+        <p>Sebagai seorang pelajar yang mendalami <strong>Web Development</strong>, saya percaya bahwa teknologi adalah alat untuk memecahkan masalah nyata. Saya mendedikasikan waktu saya untuk mempelajari fundamental web dan manajemen database demi menghasilkan aplikasi yang skalabel.</p>
+        <ul class="bio-list">
+          <li><strong>Status:</strong> Pelajar / Web Developer</li>
+          <li><strong>Lokasi:</strong> Indonesia</li>
+          <li><strong>Minat:</strong> Frontend Dev, SQL Architecture</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="kompetensi">
+  <div class="container">
+    <h1>Keahlian Teknis</h1>
+    <div class="skills-grid">
+      <div class="skill-card">
+        <span>HTML5</span>
+        <div class="bar"><span style="width:90%"></span></div>
+      </div>
+      <div class="skill-card">
+        <span>CSS3 & Responsive Design</span>
+        <div class="bar"><span style="width:85%"></span></div>
+      </div>
+      <div class="skill-card">
+        <span>JavaScript (ES6+)</span>
+        <div class="bar"><span style="width:75%"></span></div>
+      </div>
+      <div class="skill-card">
+        <span>SQL & Database Design</span>
+        <div class="bar"><span style="width:65%"></span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="portofolio">
+  <div class="container">
+    <h1>Project Pilihan</h1>
+    <div class="project-card">
+      <div class="project-info">
+        <h3>My Digital Ecosystem</h3>
+        <p>Kumpulan dokumentasi proyek dan tugas pengembangan web yang terintegrasi di Google Drive. Menunjukkan perjalanan pembelajaran yang terstruktur.</p>
+        <a href="https://drive.google.com/drive/folders/1OjZdWXlrzYGJ0wBW88FSKreZ17vicJSw" target="_blank" class="project-link">Buka Repository Drive →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="artikel">
+  <div class="container">
+    <h1>Artikel & Pemikiran</h1>
+    <div class="article-grid">
+      <article class="article-card">
+        <span class="date">04 Feb 2026</span>
+        <h3>Pentingnya Belajar Fundamental CSS</h3>
+        <p>Kenapa memahami Flexbox dan Grid jauh lebih penting daripada sekadar menghafal framework seperti Tailwind atau Bootstrap di awal belajar...</p>
+        <a href="#" class="read-more-btn" data-image="https://source.unsplash.com/800x600/?code,css">Lihat Ilustrasi Lengkap</a>
+      </article>
+      
+      <article class="article-card">
+        <span class="date">01 Feb 2026</span>
+        <h3>Struktur SQL untuk Pemula</h3>
+        <p>Bagaimana mengelola data dengan efisien menggunakan teknik normalisasi database sederhana agar aplikasi web berjalan lebih cepat dan rapi.</p>
+        <a href="#" class="read-more-btn" data-image="https://source.unsplash.com/800x600/?database,server">Lihat Ilustrasi Lengkap</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="kontak">
+  <div class="container">
+    <h1>Mari Berkolaborasi</h1>
+    <div class="contact-grid">
+      <div class="contact-item">
+        <h4>📧 Email</h4>
+        <p><a href="mailto:rezasabastian7@gmail.com">rezasabastian7@gmail.com</a></p>
+      </div>
+      <div class="contact-item">
+        <h4>🌐 Media Sosial</h4>
+        <div class="social-links">
+          <a href="https://www.instagram.com/cihgalevelloe?igsh=MWlwdTg3bWlpNDYzbA==">Instagram</a> • <a href="#">GitHub</a> • <a href="#">LinkedIn</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Reza Sabastian. Built with Passion & Code.</p>
+</footer>
+
+<div class="modal-overlay" id="imageModal">
+  <div class="modal-content">
+    <span class="close-modal" id="closeModalBtn">&times;</span>
+    <img src="" alt="Ilustrasi Artikel" id="modalImage" class="modal-img-content">
+    <p class="modal-caption">Ilustrasi visual terkait topik artikel.</p>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
